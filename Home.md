@@ -58,7 +58,7 @@ Run one of the following commands from the PowerShell console of the version of 
     Install-Module -Name ScriptMessage -Scope CurrentUser
 
     # Specify an Older Version Example
-    Install-Module -Name ScriptMessage -RequiredVersion 0.3.0
+    Install-Module -Name ScriptMessage -RequiredVersion 1.0.5
 
     # Update an Already Installed Module to the Latest Version
     Update-Module -Name ScriptMessage
